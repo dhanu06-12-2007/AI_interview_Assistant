@@ -7,7 +7,7 @@ role=st.selectbox("job role",["Python Developer","Java Developer","Data Analyst"
 key=st.secrets["GROQ_API_KEY"]
 client=Groq(api_key=key)
 prompt="Generate 5 interviews questions for the role "+role
-if st.Button("Generate Response"):
+if st.button("Generate Response"):
  response=client.chat.completions.create(model="openai/gpt-oss-120b",
                                       messages=[
                                             {
